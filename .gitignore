@@ -1,0 +1,11 @@
+# MetaTrader compiled files
+*.ex5
+
+# MetaEditor temporary files
+*.log
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
